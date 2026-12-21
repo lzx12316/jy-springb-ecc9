@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · 基于SpringBoot的游戏账号交易系统的设计与实现**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/18.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/18.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -21,7 +20,7 @@
 <h2>技术架构</h2>
 <h3>1. 整体架构设计</h3>
 <p>系统采用经典的分层架构模式，分为表现层、业务逻辑层、数据访问层和数据库层。前端通过 RESTful API 与后端通信，后端负责处理业务逻辑、权限校验及数据持久化。</p>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="架构图"></a></p>
+<p><img src="images/01.jpg" alt="架构图"></p>
 <h3>2. 核心技术选型理由</h3>
 <ul>
 <li><strong>Spring Boot</strong>: 作为基础框架，利用其自动配置和起步依赖特性，简化了应用搭建过程，提高了开发效率，并内置 Tomcat 容器便于部署。</li>
@@ -220,38 +219,38 @@
 <h2>六、功能模块截图</h2>
 <h3>前台用户端</h3>
 <h4>前台-秒杀账号列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="前台-秒杀账号列表"></a></p>
+<p><img src="images/02.jpg" alt="前台-秒杀账号列表"></p>
 <h4>前台-商家列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="前台-商家列表"></a></p>
+<p><img src="images/03.jpg" alt="前台-商家列表"></p>
 <h4>前台-账号分类列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="前台-账号分类列表"></a></p>
+<p><img src="images/04.jpg" alt="前台-账号分类列表"></p>
 <h4>前台-账号信息列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="前台-账号信息列表"></a></p>
+<p><img src="images/05.jpg" alt="前台-账号信息列表"></p>
 <h4>前台-收藏列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="前台-收藏列表"></a></p>
+<p><img src="images/06.jpg" alt="前台-收藏列表"></p>
 <h4>前台-个人中心</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="前台-个人中心"></a></p>
+<p><img src="images/07.jpg" alt="前台-个人中心"></p>
 <h4>前台-公告列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/08.jpg" alt="前台-公告列表"></a></p>
+<p><img src="images/08.jpg" alt="前台-公告列表"></p>
 <h3>后台管理端</h3>
 <h4>后台-登录页</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/09.jpg" alt="后台-登录页"></a></p>
+<p><img src="images/09.jpg" alt="后台-登录页"></p>
 <h4>后台-订单管理</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/10.jpg" alt="后台-订单管理"></a></p>
+<p><img src="images/10.jpg" alt="后台-订单管理"></p>
 <h4>后台-关于我们</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/11.jpg" alt="后台-关于我们"></a></p>
+<p><img src="images/11.jpg" alt="后台-关于我们"></p>
 <h4>后台-秒杀账号</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/12.jpg" alt="后台-秒杀账号"></a></p>
+<p><img src="images/12.jpg" alt="后台-秒杀账号"></p>
 <h4>后台-秒杀账号评论</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/13.jpg" alt="后台-秒杀账号评论"></a></p>
+<p><img src="images/13.jpg" alt="后台-秒杀账号评论"></p>
 <h4>后台-平台资讯</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/14.jpg" alt="后台-平台资讯"></a></p>
+<p><img src="images/14.jpg" alt="后台-平台资讯"></p>
 <h4>后台首页</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/15.jpg" alt="后台首页"></a></p>
+<p><img src="images/15.jpg" alt="后台首页"></p>
 <h4>后台-用户</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/16.jpg" alt="后台-用户"></a></p>
+<p><img src="images/16.jpg" alt="后台-用户"></p>
 <h4>后台-账号分类</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/17.jpg" alt="后台-账号分类"></a></p>
+<p><img src="images/17.jpg" alt="后台-账号分类"></p>
 
 ---
 
@@ -260,9 +259,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | 基于SpringBoot的游戏账号交易系统的设计与实现 |
-| 运行截图 | 本文 17 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github](https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E6%B8%B8%E6%88%8F%E8%B4%A6%E5%8F%B7%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 17 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
